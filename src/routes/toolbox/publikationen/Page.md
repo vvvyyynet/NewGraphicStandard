@@ -31,7 +31,7 @@ Das gesamte Wissen in einem kompakten A5-Format, für den online Gebrauch oder z
 
 ## New Graphic Standard A—Z <br>Français
 
-De A à Z : Concevoir de manière responsable – Chapitres 1 à 3 (1re partie). La version complète sera disponible d'ici fin octobre.
+De A à Z : Concevoir de manière responsable – dans un format A5 compact, à consulter en ligne ou à imprimer soi-même (configuration d’impression recommandée : deux pages par feuille A4, recto-verso).
 
 <Div classes='flex flex-wrap gap-5'>
 
